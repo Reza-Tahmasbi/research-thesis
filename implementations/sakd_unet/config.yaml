@@ -1,0 +1,4 @@
+model: 
+  name: sakd_unet 
+training: 
+  epochs: 100 
