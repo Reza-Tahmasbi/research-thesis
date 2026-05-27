@@ -1,3 +1,12 @@
+<div align="center">
+<h1> Spiking Mamba-UNet </h1>
+
+</div>
+
+<p>
+I am developing the <b>Spiking Mamba-UNet</b> model for <b>low-power</b> systems.
+</p>
+
 # Research-Thesis
 
 Experiments, paper replications, and SNN prototypes for my thesis on neuromorphic medical segmentation. 
