@@ -4,7 +4,12 @@
 </div>
 
 <p>
-I am developing the <b>Spiking Mamba-UNet</b> model for <b>low-power</b> systems.
+I am developing <b>Spiking Mamba-UNet</b> model for <b>low-power</b> systems.
+</p>
+
+<br>
+<p align="center">
+  <img src="assets/banner.png" width="80%" />
 </p>
 
 # Research-Thesis
